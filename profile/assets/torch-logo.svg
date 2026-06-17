@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 96" width="300" height="96" role="img" aria-label="Torch Tech">
+  <defs>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="0.4" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="flameInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FDE68A"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(-14.4,6) scale(0.33)">
+    <rect x="120" y="186" width="16" height="58" rx="7" fill="#111827"/>
+    <rect x="110" y="180" width="36" height="12" rx="4" fill="#1F2937"/>
+    <path d="M104 168 L152 168 L144 186 L112 186 Z" fill="#1F2937"/>
+    <path d="M128 24 C148 62 170 82 170 120 C170 152 150 172 128 172 C106 172 86 152 86 120 C86 82 108 62 128 24 Z" fill="url(#flame)"/>
+    <path d="M128 74 C139 98 148 108 148 128 C148 146 139 158 128 158 C117 158 108 146 108 128 C108 108 117 98 128 74 Z" fill="url(#flameInner)"/>
+  </g>
+  <text x="62" y="60" font-family="'Space Grotesk','Inter',-apple-system,'Segoe UI',sans-serif" font-size="44" font-weight="700" letter-spacing="-1">
+    <tspan fill="#0B1220">Torch</tspan><tspan fill="#F59E0B"> Tech</tspan>
+  </text>
+</svg>

@@ -1,0 +1,59 @@
+name: "🤖 Agent task"
+description: "A scoped task to hand to an AI agent (Claude Code / Codex)"
+labels: ["agent:ready"]
+body:
+  - type: markdown
+    attributes:
+      value: "Write this so an autonomous agent can pick it up with no extra context. Link the exact docs and files."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - platform
+        - studio
+        - translate
+        - listings
+        - channel
+        - trends
+        - bundles
+        - packaging
+        - knowledge-base
+        - human-in-the-loop
+        - docs
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: One or two sentences. What should be true when this is done?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context & sources of truth
+      description: Links into torch-ecosystem docs and the files the agent should read first.
+      value: |
+        - Spec:
+        - Standards: tech-standards.md, security-and-compliance.md
+        - Files likely involved:
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: What the agent must NOT do (e.g. don't touch the durable queue, don't change the public API).
+  - type: textarea
+    id: dod
+    attributes:
+      label: Definition of done
+      value: |
+        - [ ] Tests written first (TDD) and passing
+        - [ ] Lint + type-check clean
+        - [ ] Docs updated
+        - [ ] PR references this issue, CODEOWNERS review requested
+    validations:
+      required: true

@@ -1,0 +1,53 @@
+name: "✨ Feature"
+description: "Propose a new capability or improvement"
+labels: ["type:feat"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which product or platform service does this belong to?
+      options:
+        - platform
+        - studio
+        - translate
+        - listings
+        - channel
+        - trends
+        - bundles
+        - packaging
+        - knowledge-base
+        - human-in-the-loop
+        - docs
+    validations:
+      required: true
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Roadmap phase
+      options: ["phase:0", "phase:1", "phase:2", "phase:3", "continuous"]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / motivation
+      description: What user or business problem does this solve? Link the relevant doc in torch-ecosystem.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: A checklist of what "done" means.
+      value: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
