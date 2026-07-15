@@ -10,14 +10,16 @@ body:
     attributes:
       label: Area
       options:
-        - platform
-        - studio
-        - translate
         - listings
-        - channel
+        - studio
         - trends
+        - platform
         - bundles
-        - packaging
+        - brief
+        - concepts
+        - signals
+        - translate
+        - website
         - knowledge-base
         - human-in-the-loop
         - docs

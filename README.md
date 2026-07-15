@@ -1,6 +1,6 @@
 # .github
 
-Organization-level defaults for [Torch Tech](https://github.com/TorchTechnology):
+Organization-level defaults for [Torch Technology](https://github.com/TorchTechnology):
 
 - **`profile/README.md`** — the public org profile shown on the organization page.
 - **`profile/assets/`** — brand logos used by the profile.

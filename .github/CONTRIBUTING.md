@@ -1,6 +1,6 @@
 # Contributing to Torch
 
-We build with **agentic AI** (Claude Code, Codex) on top of human review. These conventions keep seven repos consistent.
+We build with **agentic AI** (Claude Code, Codex) on top of human review. These conventions keep every Torch repository consistent.
 
 ## Source of truth
 
